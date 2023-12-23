@@ -16,6 +16,7 @@ CreateGIHint("bulb", "This is my own Hint!", self, nil)
 timer.Simple(5, function() RemoveGIHint(self) end)
 ```
 This code will create hint with Bulb icon, Text "This is my own Hint!" on entity inside their lua file without any sound.
+After 5 seconds, hint will be deleted.
 
 
 
