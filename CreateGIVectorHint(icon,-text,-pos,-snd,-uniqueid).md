@@ -16,7 +16,7 @@ CreateGIVectorHint("point_down", "Go here!", Vector(50, 100, 0), "beep1", "GoHer
 timer.Simple(10, function() RemoveGIVectorHint("GoHereMarker") end)
 ```
 
-This code will create hint with "point_down" icon, text "Go here!" on position XYZ: 50, 100, 0 with UniqueID "GoHereMarker".
+This code will create hint with "point_down" icon, text "Go here!" on position XYZ: (50, 100, 0) which will play sound "beep1" and with UniqueID "GoHereMarker".
 After 10 seconds, this marker will be removed.
 
 
