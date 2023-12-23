@@ -1,0 +1,1 @@
+This function removes hint with provided UniqueID. Make sure that you wrote correct ID, otherwise hint wont be deleted.
